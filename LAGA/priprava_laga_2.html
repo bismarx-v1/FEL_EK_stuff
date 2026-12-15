@@ -169,8 +169,9 @@ window.MathJax={tex:{inlineMath:[['\\(','\\)']],displayMath:[['\\[','\\]']]},svg
   <h1>Příprava na 2. zápočtový test</h1>
   <p class="lead">Soustavy rovnic, GEM, inverzní matice a determinanty. Plán po dnech, teorie podle výtahů, typové otázky z 16 minulých testů s řešením a drill definic.</p>
   <p class="meta">Podle <a href="https://math.fel.cvut.cz/en/people/velebil/teaching/b0b01laga.html" target="_blank" rel="noopener">stránky předmětu</a>: „determinanty a soustavy lineárních rovnic, tj. témata 06A až 07B včetně“. Opravný termín (pro oba testy): pravděpodobně 4. a/nebo 5. 1. 2027.</p>
+  <p class="meta"><strong>Upřesnění od cvičícího:</strong> teorie = přednášky 6A až 7B; početně <strong>domácí úkoly 7 až 9 + Cramerovo pravidlo</strong>; výpočet adjungované matice <strong>nebude</strong>. Přehled typů je <a href="#ul79">níže</a>.</p>
   <div class="facts">
-    <div><b>7.–11. 12.</b><span>na cvičení, témata 06A–07B</span></div>
+    <div><b>út 15. 12.</b><span>na cvičení, teorie 06A–07B</span></div>
     <div><b>40 min</b><span>čistého času</span></div>
     <div><b>2 × 5 + 10</b><span>2 teoretické otázky + 1 příklad</span></div>
     <div><b>min. 10 / 20</b><span>bodů na úspěch</span></div>
@@ -200,7 +201,7 @@ window.MathJax={tex:{inlineMath:[['\\(','\\)']],displayMath:[['\\[','\\]']]},svg
     <label><input type="checkbox" id="q3"><span class="d">Den 3</span><span class="t"><b>Inverzní matice, regulární matice</b><span>Téma <a href="#u3">U3</a> · ul8 úloha 1 · teorie <a href="#teorie">T1–T4</a></span></span></label>
     <label><input type="checkbox" id="q4"><span class="d">Den 4</span><span class="t"><b>Permutace, znaménko, definice determinantu</b><span>Téma <a href="#u4">U4</a> · ul9 úlohy 2–4 · <a href="#definice">drill</a> determinantu</span></span></label>
     <label><input type="checkbox" id="q5"><span class="d">Den 5</span><span class="t"><b>Vlastnosti determinantu, determinant přes GEM</b><span>Téma <a href="#u5">U5</a> · teorie <a href="#teorie">T5–T9</a> · ul9 úloha 5</span></span></label>
-    <label><input type="checkbox" id="q6"><span class="d">Den 6</span><span class="t"><b>Laplaceův rozvoj, adjungovaná matice, Cramer</b><span>Téma <a href="#u6">U6</a> · příklady <a href="#v4">V4</a>–<a href="#v6">V6</a></span></span></label>
+    <label><input type="checkbox" id="q6"><span class="d">Den 6</span><span class="t"><b>Laplaceův rozvoj a Cramerovo pravidlo</b><span>Téma <a href="#u6">U6</a> · příklady <a href="#v5">V5</a>, <a href="#v6">V6</a>, <a href="#v8">V8</a> · ul9 úlohy 7 a 9 · adjungovanou jen jako definici</span></span></label>
     <label class="key"><input type="checkbox" id="q7"><span class="d">Den 7</span><span class="t"><b>Minulý test na čas (40 minut)</b><span>Například Dostál nebo ukázka 2019, bez nápovědy. Pak porovnej s řešeními níže.</span></span></label>
     <label><input type="checkbox" id="q8"><span class="d">Den 8</span><span class="t"><b>Jen definice a seznam chyb</b><span><a href="#definice">Drill</a> · <a href="#tahak">taháček</a> · spánek</span></span></label>
   </div>
@@ -236,6 +237,16 @@ window.MathJax={tex:{inlineMath:[['\\(','\\)']],displayMath:[['\\[','\\]']]},svg
     <tr><td>Důkazy s maticemi (\(AB\) regulární, \(AB=BA\)?, maticová rovnice)</td><td>5</td><td>6</td><td><a href="#teorie">T1–T4</a></td></tr>
   </table></div>
   <p class="meta">Dostál navíc dává úlohu 1 jako tabulku ANO/NE (5 tvrzení, body: 3 správně = 1 b, 4 = 3 b, 5 = 5 b). Viz <a href="#anone">tréninkovou tabulku</a>.</p>
+  <div class="blk warn" id="ul79"><span class="lbl">Tvůj cvičící: početní úloha bude z domácích úkolů 7–9 nebo Cramer</span>
+    <p>Výsledky má cvičící přímo v zadáních v hranatých závorkách. Adjungovanou matici počítat nebude (definici ale z teorie umět).</p>
+    <div class="tbl"><table>
+      <tr><th>Úkol</th><th>Typy úloh</th><th>V dokumentu</th></tr>
+      <tr><td><strong>ul7</strong> GEM</td><td>vyřeš soustavu (i nad \(\mathbb F_p\)), homogenní soustava = jádro, leží vektor ve spanu?, soustava s neznámými koeficienty</td><td><a href="#u1">U1</a>, <a href="#v1">V1</a>, <a href="#v2">V2</a>, <a href="#v7">V7</a></td></tr>
+      <tr><td><strong>ul8</strong> aplikace GEM</td><td>inverze přes \((A\mid E)\) (i nad \(\mathbb Z_7\), \(\mathbb F_5\)), levá inverze nečtvercové matice, matice zobrazení v jiné bázi \(T^{-1}AT\), vzor vektoru u isomorfismu, polynomy procházející body, přímka/rovina: parametrický tvar ↔ rovnice</td><td><a href="#u2">U2</a>, <a href="#u3">U3</a>, <a href="#v3">V3</a></td></tr>
+      <tr><td><strong>ul9</strong> determinanty</td><td>vypiš permutace s podmínkou, znaménko, determinant \(3\times3\) z definice (tabulka 6 permutací), determinant přes GEM (i nad \(\mathbb Z_5\)), Sarrus, Laplace \(4\times4\) a \(5\times5\), ANO/NE o determinantu</td><td><a href="#u4">U4</a>, <a href="#u5">U5</a>, <a href="#v8">V8</a></td></tr>
+      <tr><td><strong>Cramer</strong></td><td>jedna neznámá ze soustavy se čtvercovou regulární maticí, často s parametrem</td><td><a href="#u6">U6</a>, <a href="#v6">V6</a></td></tr>
+    </table></div>
+  </div>
 </section>
 
 <!-- ============ U1 ============ -->
@@ -605,6 +616,18 @@ window.MathJax={tex:{inlineMath:[['\\(','\\)']],displayMath:[['\\[','\\]']]},svg
     </div></details>
   </div>
 
+  <h3>Rondošova ukázka teorie 2</h3>
+  <p class="prose">Zdroj: <code>materials/Rondos-materialy/LAG_Ukazka teoretickych prikladu 2.pdf</code> (výsledky jsou v PDF, zdůvodnění doplnil Claude).</p>
+  <div class="qlist">
+    <details><summary><span class="qnum">R1</span>Má-li \((A\mid\vec b)\) nekonečně mnoho řešení a \(\vec x\) je řešení, je řešením i \(2\vec x\)? A pro \(\vec b=\vec o\)?</summary><div class="body"><p><strong>Neplatí</strong>: \(A(2\vec x)=2\vec b\neq\vec b\) pro \(\vec b\neq\vec o\); např. \(x+y=1\) a \(\vec x=(1,0)\), ale \(2\vec x=(2,0)\) dává \(2\neq1\). Pro \(\vec b=\vec o\) <strong>platí</strong>: \(A(2\vec x)=2\vec o=\vec o\).</p></div></details>
+    <details><summary><span class="qnum">R2</span>Má-li \(A\in\mathbb R^{3\times3}\) nulový determinant, nemá \((A\mid\vec b)\) řešení pro žádné \(\vec b\) bez nulových složek.</summary><div class="body"><p><strong>Neplatí.</strong> \(A=\begin{pmatrix}1&amp;0&amp;0\\0&amp;1&amp;0\\1&amp;1&amp;0\end{pmatrix}\) má \(\det A=0\) (nulový sloupec), \(\vec b=(1,1,2)^T\) nemá nulovou složku a \(\vec x=(1,1,0)^T\) je řešení.</p></div></details>
+    <details><summary><span class="qnum">R3</span>\(A=\begin{pmatrix}a&amp;b\\c&amp;d\end{pmatrix}\): najdi \(\operatorname{adj}A\). Plyne z \(\operatorname{adj}B=\operatorname{adj}A\), že \(B=A\)?</summary><div class="body"><p>\(\operatorname{adj}A=\begin{pmatrix}d&amp;-b\\-c&amp;a\end{pmatrix}\). <strong>Platí</strong>: z \(\operatorname{adj}B=\operatorname{adj}A\) přečtu všechny čtyři položky \(B\) (\(d'=d,\ -b'=-b,\ -c'=-c,\ a'=a\)), tedy \(B=A\).</p></div></details>
+    <details><summary><span class="qnum">R4</span>\(\det\begin{pmatrix}a&amp;b\\c&amp;d\end{pmatrix}\)? Jsou-li \(a,b,c,d\ge0\), je \(\det A\ge0\)?</summary><div class="body"><p>\(\det A=ad-bc\). <strong>Neplatí</strong>: \(\begin{pmatrix}0&amp;1\\1&amp;0\end{pmatrix}\) má determinant \(-1\).</p></div></details>
+    <details><summary><span class="qnum">R5</span>\(A=(a_1\ a_2)\), \(B=(b_1,b_2)^T\): \(\det(AB)\), \(\det(BA)\); může být \(\det(AB)=\det(BA)\) pro nenulové \(A,B\)?</summary><div class="body"><p>\(AB\) je \(1\times1\): \(\det(AB)=a_1b_1+a_2b_2\). \(BA\) je \(2\times2\) s řádky \(b_1(a_1,a_2)\), \(b_2(a_1,a_2)\), tedy lineárně závislými: \(\det(BA)=0\). <strong>Může</strong>: \(A=(1\ 1)\), \(B=(1,-1)^T\) dá \(1-1=0\).</p><p class="meta">Pozor: \(\det(AB)=\det A\det B\) platí jen pro čtvercové matice.</p></div></details>
+    <details><summary><span class="qnum">R6</span>Pokud \(A=\operatorname{adj}A\) (pro \(2\times2\)), je \(A^2\) násobkem \(E\)?</summary><div class="body"><p><strong>Platí.</strong> \(A=\operatorname{adj}A\) znamená \(a=d\), \(b=-b\), \(c=-c\), tedy \(b=c=0\) a \(A=aE\). Pak \(A^2=a^2E\).</p></div></details>
+    <details><summary><span class="qnum">R7</span>\(\pi,\sigma\in S_n\) mají stejné znaménko. Je \(\pi\circ\sigma\) sudá? Platí \(\pi\circ\sigma=\sigma\circ\pi\)?</summary><div class="body"><p>(a) <strong>Platí</strong>: \(\operatorname{sign}(\pi\circ\sigma)=\operatorname{sign}\pi\cdot\operatorname{sign}\sigma=(\pm1)^2=1\). (b) <strong>Neplatí</strong>: v \(S_3\) jsou \(\pi=\begin{bmatrix}1&amp;2&amp;3\\2&amp;1&amp;3\end{bmatrix}\) a \(\sigma=\begin{bmatrix}1&amp;2&amp;3\\1&amp;3&amp;2\end{bmatrix}\) obě liché, ale \(\pi(\sigma(2))=\pi(3)=3\), kdežto \(\sigma(\pi(2))=\sigma(1)=1\).</p></div></details>
+  </div>
+
   <h3 id="anone">Tabulka ANO / NE (Dostál, úloha 1)</h3>
   <p class="prose">Bez zdůvodnění, ale pro sebe si ho promysli. Zakryj pravý sloupec.</p>
   <div class="tbl"><table>
@@ -662,7 +685,7 @@ window.MathJax={tex:{inlineMath:[['\\(','\\)']],displayMath:[['\\[','\\]']]},svg
       <p>Zkouška: \(\vec p\) dává \(1=1\), \(1=1\); \(\vec v_1\): \(1-1=0\), \(1-1=0\); \(\vec v_2\): \(-1+2-1=0\), \(-1+1=0\) ✓.</p>
     </div></details>
 
-    <details id="v4"><summary><span class="qnum">V4</span>\(A=\begin{pmatrix}1&amp;-1&amp;2\\-1&amp;0&amp;-1\\1&amp;-2&amp;3\end{pmatrix}\): spočti \(\det A\), \(\operatorname{adj}A\), \(A\cdot\operatorname{adj}A\), a rozhodni, zda existuje \(A^{-1}\).</summary><div class="body">
+    <details id="v4"><summary><span class="qnum">V4</span>\(A=\begin{pmatrix}1&amp;-1&amp;2\\-1&amp;0&amp;-1\\1&amp;-2&amp;3\end{pmatrix}\): spočti \(\det A\), \(\operatorname{adj}A\), \(A\cdot\operatorname{adj}A\), a rozhodni, zda existuje \(A^{-1}\). <span class="meta">(u tvého cvičícího jen \(\det A\))</span></summary><div class="body">
       <p><strong>Sarrus:</strong> \(1\cdot0\cdot3+(-1)(-1)\cdot1+2\cdot(-1)(-2)-\big(2\cdot0\cdot1+(-1)(-1)\cdot3+1\cdot(-1)(-2)\big)=0+1+4-(0+3+2)=\mathbf 0\).</p>
       <p><strong>Algebraické doplňky</strong> \(\mathcal A_{ij}=(-1)^{i+j}\det A_{ij}\):
       \(\mathcal A_{11}=-2,\ \mathcal A_{12}=2,\ \mathcal A_{13}=2,\ \mathcal A_{21}=-1,\ \mathcal A_{22}=1,\ \mathcal A_{23}=1,\ \mathcal A_{31}=1,\ \mathcal A_{32}=-1,\ \mathcal A_{33}=-1.\)</p>
@@ -700,6 +723,29 @@ window.MathJax={tex:{inlineMath:[['\\(','\\)']],displayMath:[['\\[','\\]']]},svg
     </div></details>
   </div>
 
+  <h3>Rondošova ukázka početních příkladů 2 (jen výsledky)</h3>
+  <p class="prose">Zdroj: <code>materials/Rondos-materialy/LAG_Ukazka pocetnich prikladu 2.pdf</code>. Výsledky jsou z PDF, Claude je přepočítal. Rondoš počítá i adjungovanou matici; tvůj cvičící podle svého oznámení ne.</p>
+  <div class="tbl"><table>
+    <tr><th>Zadání</th><th>Výsledek</th></tr>
+    <tr><td>1. \(\det\begin{pmatrix}-3&amp;2&amp;0&amp;6\\2&amp;1&amp;4&amp;9\\1&amp;-2&amp;0&amp;1\\5&amp;-1&amp;2&amp;3\end{pmatrix}\), je regulární?</td><td>\(-146\), ano</td></tr>
+    <tr><td>2. \(A=\begin{pmatrix}0&amp;2&amp;1\\2&amp;5&amp;2\\1&amp;1&amp;0\end{pmatrix}\): \(\operatorname{adj}A\), \(A\operatorname{adj}A\), \(A^{-1}\)</td><td>\(\operatorname{adj}A=\begin{pmatrix}-2&amp;1&amp;-1\\2&amp;-1&amp;2\\-3&amp;2&amp;-4\end{pmatrix}\), \(A\operatorname{adj}A=E_3\), \(A^{-1}=\operatorname{adj}A\) (\(\det A=1\))</td></tr>
+    <tr><td>3. \(\left(\begin{array}{cccc|c}2&amp;1&amp;1&amp;-1&amp;-1\\1&amp;3&amp;2&amp;0&amp;1\\4&amp;2&amp;1&amp;1&amp;-3\\5&amp;5&amp;4&amp;-2&amp;-1\end{array}\right)\)</td><td>\((-1,0,1,0)^T+\operatorname{span}\{(0,-2,3,1)^T\}\)</td></tr>
+    <tr><td>4. \(A=\begin{pmatrix}1&amp;4\\6&amp;3\end{pmatrix}\), \(B=\begin{pmatrix}7&amp;7\\-3&amp;9\end{pmatrix}\), \(C=\begin{pmatrix}1&amp;2\\2&amp;4\end{pmatrix}\), \(D=\begin{pmatrix}3&amp;6\\-1&amp;-2\end{pmatrix}\): regularita \(A,C\); vyřeš \(XA=B\) a \(XC=D\)</td><td>\(\det A=-21\) (regulární), \(\det C=0\) (singulární); \(X=BA^{-1}=\begin{pmatrix}1&amp;1\\3&amp;-1\end{pmatrix}\); \(X=\begin{pmatrix}3-2s&amp;s\\-1-2t&amp;t\end{pmatrix}\), \(s,t\in\mathbb R\)</td></tr>
+    <tr><td>5. \(\left(\begin{array}{ccc|c}a+5&amp;-2&amp;0&amp;a+5\\3&amp;a&amp;0&amp;3\\0&amp;1&amp;1&amp;1\end{array}\right)\): řešitelnost pro \(a=-2\), řešení pro \(a=-3\), jinak 3. složka</td><td>\(\det=(a+2)(a+3)\). \(a=-2\): má řešení; \(a=-3\): \((1,0,1)^T+\operatorname{span}\{(-1,-1,1)^T\}\); jinak jediné řešení, \(x_3=1\)</td></tr>
+  </table></div>
+  <p class="meta">Nový typ: <strong>maticová rovnice \(XA=B\)</strong>. Pro regulární \(A\) je \(X=BA^{-1}\) (násobíš <em>zprava</em>). Pro singulární \(C\) napiš \(X=\begin{pmatrix}x_1&amp;x_2\\x_3&amp;x_4\end{pmatrix}\), roznásob \(XC\) a vyřeš soustavu GEM.</p>
+
+  <h3>Determinanty z ul9 (jen výsledky)</h3>
+  <div class="tbl"><table>
+    <tr><th>Zadání</th><th>Výsledek</th></tr>
+    <tr><td>Z definice (tabulka 6 permutací): \(\begin{pmatrix}\frac12&amp;\frac32&amp;1\\2&amp;0&amp;3\\0&amp;1&amp;-2\end{pmatrix}\)</td><td>\(\frac{13}{2}\)</td></tr>
+    <tr><td>\(\begin{pmatrix}0&amp;1&amp;1\\1&amp;2&amp;3\\1&amp;1&amp;2\end{pmatrix}\) nad \(\mathbb Q\); \(\begin{pmatrix}1&amp;2\\2&amp;2\end{pmatrix}\) nad \(\mathbb Z_3\)</td><td>\(0\); \(1\)</td></tr>
+    <tr><td>\(\begin{pmatrix}3&amp;0&amp;2&amp;4\\1&amp;2&amp;2&amp;0\\4&amp;1&amp;0&amp;1\\2&amp;0&amp;1&amp;3\end{pmatrix}\) nad \(\mathbb Z_5\)</td><td>\(1\)</td></tr>
+    <tr><td>\(\begin{pmatrix}1&amp;0&amp;2&amp;3\\3&amp;1&amp;2&amp;2\\2&amp;0&amp;1&amp;4\\1&amp;2&amp;2&amp;2\end{pmatrix}\) nad \(\mathbb Q\)</td><td>\(-23\)</td></tr>
+    <tr><td>\(\begin{pmatrix}1&amp;3&amp;-3&amp;1&amp;1\\3&amp;2&amp;7&amp;5&amp;-9\\2&amp;1&amp;-1&amp;2&amp;0\\1&amp;2&amp;2&amp;1&amp;-1\\2&amp;-1&amp;3&amp;2&amp;7\end{pmatrix}\) nad \(\mathbb Q\)</td><td>\(-344\)</td></tr>
+    <tr><td>ANO/NE: (a) přirozené prvky ⇒ přirozený determinant; (b) det součinu dvou nenulových matic je nenulový; (c) \(\det\) je lineární zobrazení</td><td>(a) NE, \(\begin{vmatrix}1&amp;2\\3&amp;4\end{vmatrix}=-2\); (b) NE, \(\operatorname{diag}(1,0)\cdot\operatorname{diag}(0,1)=O\); (c) NE pro \(n\ge2\), \(\det(2A)=2^n\det A\)</td></tr>
+  </table></div>
+
   <h3>Další k procvičení (jen výsledky)</h3>
   <div class="tbl"><table>
     <tr><th>Zadání</th><th>Výsledek</th></tr>
@@ -716,26 +762,22 @@ window.MathJax={tex:{inlineMath:[['\\(','\\)']],displayMath:[['\\[','\\]']]},svg
 <!-- ============ DEFINICE ============ -->
 <section id="definice">
   <h2>Drill definic</h2>
-  <p class="prose">Zakryj odpověď, napiš definici celou větou a pak rozbal. Znění odpovídá výtahům 04A–07B. ★ = už bylo v testu. Šedá poznámka říká, co v testu případně definovat navíc.</p>
+  <p class="prose">Definice jsou seřazené postupně: každá používá jen pojmy definované nad ní (šedě „potřebuje“). Zakryj odpověď, napiš definici celou větou a pak rozbal. Znění odpovídá výtahům 04A–07B. ★ = už bylo v testu. Šedá poznámka říká, co v testu případně definovat navíc.</p>
+  <p class="meta"><strong>Seznam pro 2. test od Rondoše</strong> (<code>materials/Rondos-materialy/LAG_Definice 2.pdf</code>): elementární řádkové úpravy, regulární a singulární matice, Frobeniova věta, permutace, znaménko permutace, symetrická grupa permutací, determinant, algebraický doplněk, adjungovaná matice, Cramerova věta. Drill je zkrácený na 10 pojmů, které sis vybral (14. 12.); z Rondošova seznamu tu nejsou elementární úpravy, regulární matice, symetrická grupa a Cramerova věta. Znění u permutací odpovídá i seznamu definic od Dvořáka (<code>materials/Dvorak-materialy/definice.pdf</code>).</p>
   <div class="qlist">
-    <details><summary>★ Matice</summary><div class="body"><p>Matice \(A\) nad tělesem \(\mathbb F\) o \(r\) řádcích a \(s\) sloupcích je tabulka \(A=(a_{ij})\) prvků \(a_{ij}\in\mathbb F\), \(i=1,\dots,r\), \(j=1,\dots,s\). Sloupcový zápis \(A=(\vec a_1,\dots,\vec a_s)\). Matici ztotožňujeme s lineárním zobrazením \(A:\mathbb F^s\to\mathbb F^r\), které posílá \(\vec e_j\mapsto\vec a_j\).</p></div></details>
-    <details><summary>★ Soustava lineárních rovnic a její řešení</summary><div class="body"><p>Ať \(A\) je matice nad \(\mathbb F\) o \(r\) řádcích a \(s\) sloupcích a \(\vec b\in\mathbb F^r\). Zápis \(A\cdot\vec x=\vec b\) je soustava \(r\) lineárních rovnic o \(s\) neznámých nad \(\mathbb F\); \(A\) je matice soustavy, \(\vec b\) pravá strana a \((A\mid\vec b)\) rozšířená matice soustavy. <strong>Řešení</strong> soustavy je každý vektor \(\vec x\in\mathbb F^s\), pro který platí \(A\cdot\vec x=\vec b\).</p></div></details>
-    <details><summary>★ Ekvivalentní soustavy</summary><div class="body"><p>Soustavy \((A\mid\vec b)\) a \((A'\mid\vec b')\) \(r\) rovnic o \(s\) neznámých nad \(\mathbb F\) jsou ekvivalentní, když pro každý vektor \(\vec x\in\mathbb F^s\) platí: \(A\cdot\vec x=\vec b\) právě tehdy, když \(A'\cdot\vec x=\vec b'\).</p><p class="meta">Pokud zadání chce i pojmy: definuj řešení soustavy.</p></div></details>
-    <details><summary>★ Horní blokový tvar matice (a pivot)</summary><div class="body"><p>Matice \(M\) je v horním blokovém tvaru, když (1) každý nenulový řádek \(M\) je nad jakýmkoli řádkem samých nul a (2) pivot každého nenulového řádku je vždy více napravo než pivot předchozího řádku. <strong>Pivot</strong> řádku je jeho první nenulová položka zleva.</p></div></details>
-    <details><summary>Řádkové elementární úpravy</summary><div class="body"><p>(I) prohození dvou řádků matice; (II) vynásobení řádku matice nenulovým skalárem; (III) přičtení skalárního násobku řádku matice k jinému řádku matice.</p></div></details>
-    <details><summary>Hodnost matice</summary><div class="body"><p>Hodnost matice \(A:\mathbb F^s\to\mathbb F^r\) je \(\operatorname{rank}(A)=\dim(\operatorname{im}A)\), tj. dimenze lineárního obalu jejích sloupců. (Rovná se počtu pivotů po GEM.)</p></div></details>
-    <details><summary>Homogenní soustava, partikulární řešení, fundamentální systém</summary><div class="body"><p>Soustava \(A\vec x=\vec o\) se nazývá homogenní; množina jejích řešení je \(\ker A\). <strong>Partikulární řešení</strong> soustavy \(A\vec x=\vec b\) je jakékoli jedno její řešení \(\vec p\). <strong>Fundamentální systém</strong> soustavy \(A\vec x=\vec o\) je báze \(\ker A\).</p></div></details>
-    <details><summary>Afinní podprostor</summary><div class="body"><p>Zápisu \(\vec p+\operatorname{span}(\vec x_1,\dots,\vec x_d)\) v \(\mathbb F^s\), kde \(\vec x_1,\dots,\vec x_d\) jsou lineárně nezávislé, říkáme afinní podprostor dimense \(d\) v \(\mathbb F^s\); \((\vec x_1,\dots,\vec x_d)\) je jeho směr.</p></div></details>
-    <details><summary>Regulární a singulární matice, inverze</summary><div class="body"><p>Matice \(A:\mathbb F^n\to\mathbb F^n\) je regulární, pokud existuje matice \(A^{-1}\) taková, že \(A^{-1}\cdot A=E_n=A\cdot A^{-1}\); \(A^{-1}\) je inverze \(A\). Matice, která není regulární, je singulární.</p></div></details>
-    <details><summary>Transponovaná matice</summary><div class="body"><p>Pro matici \(M\) o \(r\) řádcích a \(s\) sloupcích je \(M^T\) matice o \(s\) řádcích a \(r\) sloupcích, jejíž sloupce jsou řádky \(M\) ve stejném pořadí, tj. \((M^T)_{ij}=m_{ji}\).</p></div></details>
-    <details><summary>★ Permutace</summary><div class="body"><p>Permutace množiny \(\{1,2,\dots,n\}\) je jakákoli bijekce \(\pi:\{1,\dots,n\}\to\{1,\dots,n\}\), tj. zobrazení, které je prosté a na.</p></div></details>
-    <details><summary>★ Znaménko permutace</summary><div class="body"><p>Ať \(\pi\) je permutace \(\{1,\dots,n\}\). \(\operatorname{sign}\pi=+1\), pokud strunový diagram \(\pi\) obsahuje sudý počet překřížení strun (\(\pi\) je sudá), a \(\operatorname{sign}\pi=-1\), pokud obsahuje lichý počet překřížení (\(\pi\) je lichá).</p><p class="meta">Ekvivalentně: počet překřížení = počet inverzí, tj. dvojic \(i&lt;j\) s \(\pi(i)&gt;\pi(j)\).</p></div></details>
-    <details><summary>★ Determinant</summary><div class="body"><p>Pro matici \(A=(a_{ij})\) typu \(n\times n\) nad tělesem \(\mathbb F\) je determinant skalár
-    \[\det(A)=\sum_{\pi\in S_n}\operatorname{sign}\pi\cdot a_{\pi(1),1}\cdot a_{\pi(2),2}\cdot\ldots\cdot a_{\pi(n),n},\]
-    kde \(S_n\) je množina všech permutací množiny \(\{1,\dots,n\}\).</p><p class="meta">Když zadání nepovolí vynechat pojmy, definuj i permutaci a znaménko permutace (výše).</p></div></details>
-    <details><summary>★ Algebraický doplněk</summary><div class="body"><p>Pro matici \(A=(\vec a_1,\dots,\vec a_n)\) typu \(n\times n\) nad \(\mathbb F\) je algebraický doplněk pozice \((i,j)\) determinant \(\mathcal A_{ij}=\det(\vec a_1,\dots,\vec a_{j-1},\vec e_i,\vec a_{j+1},\dots,\vec a_n)\), kde \(\vec e_i\) je \(i\)-tý vektor kanonické báze. (Prakticky \(\mathcal A_{ij}=(-1)^{i+j}\det A_{ij}\), kde \(A_{ij}\) vznikne vynecháním \(i\)-tého řádku a \(j\)-tého sloupce.)</p><p class="meta">Definuj i determinant.</p></div></details>
-    <details><summary>★ Adjungovaná matice (a výpočet inverze)</summary><div class="body"><p>Pro matici \(A\) typu \(n\times n\) je adjungovaná matice \(\operatorname{adj}(A)\) transponovaná matice algebraických doplňků pozic v matici \(A\), tj. \(\operatorname{adj}(A)_{ij}=\mathcal A_{ji}\).</p><p><strong>Pravidlo:</strong> \(A\cdot\operatorname{adj}(A)=\det(A)\cdot E_n=\operatorname{adj}(A)\cdot A\); pro regulární \(A\) je \(A^{-1}=\frac{1}{\det A}\operatorname{adj}(A)\).</p><p class="meta">Definuj i algebraický doplněk a determinant.</p></div></details>
-    <details><summary>★ Cramerovo pravidlo (formulace)</summary><div class="body"><p>Ať \(A\cdot\vec x=\vec b\) je soustava se čtvercovou regulární maticí \(A=(\vec a_1,\dots,\vec a_n)\) nad \(\mathbb F\). Pak \(j\)-tá položka jejího jediného řešení je \(x_j=(\det A)^{-1}\cdot\det(\vec a_1,\dots,\vec a_{j-1},\vec b,\vec a_{j+1},\dots,\vec a_n)\).</p></div></details>
+    <details><summary>1. ★ Matice <span style="color:var(--muted,#888);font-weight:400;font-size:.85em">← potřebuje: —</span></summary><div class="body"><p><strong>Matice</strong> nad tělesem \(\mathbb F\) o \(r\) řádcích a \(s\) sloupcích je tabulka čísel \(a_{ij}\in\mathbb F\) (\(i\) = řádek, \(j\) = sloupec).</p><p class="meta">Např. \(\begin{pmatrix}1&amp;2&amp;3\\4&amp;5&amp;6\end{pmatrix}\): 2 řádky, 3 sloupce, \(a_{23}=6\).</p></div></details>
+    <details><summary>2. Transponovaná matice <span style="color:var(--muted,#888);font-weight:400;font-size:.85em">← potřebuje: matice</span></summary><div class="body"><p><strong>Transponovaná matice</strong> \(M^T\) vznikne z \(M\) tak, že řádky \(M\) zapíšeme jako sloupce: \((M^T)_{ij}=m_{ji}\). Z matice \(r\times s\) vznikne matice \(s\times r\).</p><p class="meta">\(\begin{pmatrix}1&amp;2\\3&amp;4\end{pmatrix}^T=\begin{pmatrix}1&amp;3\\2&amp;4\end{pmatrix}\)</p></div></details>
+    <details><summary>3. ★ Horní blokový tvar matice (a pivot) <span style="color:var(--muted,#888);font-weight:400;font-size:.85em">← potřebuje: matice</span></summary><div class="body"><p><strong>Pivot</strong> řádku je jeho první nenulové číslo zleva.<br>Matice je v <strong>horním blokovém tvaru</strong>, když: (1) nulové řádky jsou úplně dole, (2) pivot každého řádku je víc vpravo než pivot řádku nad ním.</p><p class="meta">\(\begin{pmatrix}2&amp;1&amp;3\\0&amp;0&amp;5\\0&amp;0&amp;0\end{pmatrix}\) ✓ (pivoty 2 a 5 jdou „schodovitě“ doprava, nulový řádek dole).</p></div></details>
+    <details><summary>4. Hodnost matice <span style="color:var(--muted,#888);font-weight:400;font-size:.85em">← potřebuje: matice, obraz, dimenze</span></summary><div class="body"><p><strong>Hodnost</strong> matice \(A\) je \(\operatorname{rank}(A)=\dim(\operatorname{im}A)\), tj. kolik lineárně nezávislých sloupců matice má.</p><p class="meta">Prakticky: počet pivotů po GEM.</p></div></details>
+    <details><summary>5. Frobeniova věta (formulace) <span style="color:var(--muted,#888);font-weight:400;font-size:.85em">← potřebuje: hodnost, jádro (soustavu stačí popsat jako \(A\vec x=\vec b\))</span></summary><div class="body"><p><strong>Frobeniova věta:</strong> Soustava \(A\vec x=\vec b\) má řešení <strong>právě tehdy, když</strong> \(\operatorname{rank}(A)=\operatorname{rank}(A\mid\vec b)\).<br>Pokud řešení má a \(\vec p\) je jedno z nich, jsou všechna řešení \(\vec p+\ker(A)\), kde \(\ker(A)=\{\vec x\mid A\vec x=\vec o\}\).</p><p class="meta">Prakticky: spor \(0=c\) po GEM ⇔ ranky se liší ⇔ žádné řešení.</p></div></details>
+    <details><summary>6. ★ Permutace <span style="color:var(--muted,#888);font-weight:400;font-size:.85em">← potřebuje: —</span></summary><div class="body"><p><strong>Permutace</strong> množiny \(\{1,\dots,n\}\) je bijekce \(\pi:\{1,\dots,n\}\to\{1,\dots,n\}\) (zobrazení prosté a na), tj. přerovnání čísel \(1,\dots,n\).</p><p class="meta">\(\begin{pmatrix}1&amp;2&amp;3\\2&amp;3&amp;1\end{pmatrix}\): každé číslo dole právě jednou.</p></div></details>
+    <details><summary>7. ★ Znaménko permutace (a inverze v permutaci) <span style="color:var(--muted,#888);font-weight:400;font-size:.85em">← potřebuje: permutace</span></summary><div class="body"><p><strong>Inverze</strong> v permutaci \(\pi\) je dvojice \(i&lt;j\), pro kterou \(\pi(i)&gt;\pi(j)\) (větší číslo stojí před menším).<br><strong>Znaménko</strong>: \(\operatorname{sign}\pi=+1\) při sudém počtu inverzí, \(\operatorname{sign}\pi=-1\) při lichém.</p><p class="meta">Dolní řádek \(3,1,4,2\): inverze (3,1), (3,2), (4,2), tedy 3, sign = −1.</p></div></details>
+    <details><summary>8. ★ Determinant <span style="color:var(--muted,#888);font-weight:400;font-size:.85em">← potřebuje: permutace, znaménko; S<sub>n</sub> = množina všech permutací (je přímo v definici)</span></summary><div class="body"><p><strong>Determinant</strong> matice \(A\) typu \(n\times n\) nad \(\mathbb F\) je číslo
+    \[\det(A)=\sum_{\pi\in S_n}\operatorname{sign}\pi\cdot a_{\pi(1),1}\cdot a_{\pi(2),2}\cdots a_{\pi(n),n},\]
+    kde \(S_n\) je množina všech permutací \(\{1,\dots,n\}\).</p><p class="meta">Jen pro <strong>čtvercové</strong> matice. Připiš i definici permutace a znaménka. Pro \(n=2\) vyjde \(a_{11}a_{22}-a_{21}a_{12}\).</p></div></details>
+    <details><summary>9. ★ Algebraický doplněk <span style="color:var(--muted,#888);font-weight:400;font-size:.85em">← potřebuje: determinant</span></summary><div class="body"><p><strong>Algebraický doplněk</strong> pozice \((i,j)\) v matici \(A=(\vec a_1,\dots,\vec a_n)\) je determinant matice, ve které \(j\)-tý sloupec nahradíme vektorem \(\vec e_i\):
+    \(\mathcal A_{ij}=\det(\vec a_1,\dots,\vec e_i,\dots,\vec a_n)\).</p><p class="meta">Prakticky: \(\mathcal A_{ij}=(-1)^{i+j}\cdot\det\)(matice bez \(i\)-tého řádku a \(j\)-tého sloupce). \(\vec e_i\) = jednička na \(i\)-tém místě, jinde nuly. Připiš i definici determinantu.</p></div></details>
+    <details><summary>10. ★ Adjungovaná matice (a výpočet inverze) <span style="color:var(--muted,#888);font-weight:400;font-size:.85em">← potřebuje: algebraický doplněk, transponovaná matice</span></summary><div class="body"><p><strong>Adjungovaná matice</strong> \(\operatorname{adj}(A)\) je <strong>transponovaná</strong> matice algebraických doplňků matice \(A\): \(\operatorname{adj}(A)_{ij}=\mathcal A_{ji}\).</p><p><strong>Inverze:</strong> \(A\cdot\operatorname{adj}(A)=\det(A)\cdot E\), takže pro regulární \(A\) je \(A^{-1}=\dfrac{1}{\det A}\operatorname{adj}(A)\).</p><p class="meta">Připiš i definici algebraického doplňku a transponované matice.</p></div></details>
   </div>
 </section>
 
