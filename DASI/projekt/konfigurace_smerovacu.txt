@@ -1,0 +1,293 @@
+PLÁN P2P SPOJŮ
+
+Síť I: R-A – R-B  189.186.202.128/30  R-A Fa4/0 = 189.186.202.129, R-B Fa5/0 = 189.186.202.130
+Síť J: R-B – R-C  189.186.202.132/30  R-B Fa4/0 = 189.186.202.133, R-C Fa5/0 = 189.186.202.134
+Síť K: R-C – R-D  189.186.202.136/30  R-C Fa4/0 = 189.186.202.137, R-D Fa5/0 = 189.186.202.138
+Síť L: R-D – R-E  189.186.202.140/30  R-D Fa4/0 = 189.186.202.141, R-E Fa5/0 = 189.186.202.142
+Síť M: R-E – R-F  189.186.202.144/30  R-E Fa4/0 = 189.186.202.145, R-F Fa5/0 = 189.186.202.146
+Síť N: R-F – R-G  189.186.202.148/30  R-F Fa4/0 = 189.186.202.149, R-G Fa5/0 = 189.186.202.150
+Síť O: R-G – R-H  189.186.202.152/30  R-G Fa4/0 = 189.186.202.153, R-H Fa5/0 = 189.186.202.154
+Síť P: R-H – R-A  189.186.202.156/30  R-H Fa4/0 = 189.186.202.157, R-A Fa5/0 = 189.186.202.158
+
+PC (nastavit v Desktop -> IP Configuration)
+
+PC-A: IP 189.186.200.2  maska 255.255.255.0  brána 189.186.200.1
+PC-B: IP 189.186.198.2  maska 255.255.255.0  brána 189.186.198.1
+PC-C: IP 189.186.199.2  maska 255.255.255.0  brána 189.186.199.1
+PC-D: IP 189.186.202.2  maska 255.255.255.128  brána 189.186.202.1
+PC-E: IP 189.186.194.2  maska 255.255.254.0  brána 189.186.194.1
+PC-F: IP 189.186.196.2  maska 255.255.254.0  brána 189.186.196.1
+PC-G: IP 189.186.201.2  maska 255.255.255.0  brána 189.186.201.1
+PC-H: IP 189.186.192.2  maska 255.255.254.0  brána 189.186.192.1
+
+! ===== R-A =====
+enable
+configure terminal
+hostname R-A
+no ip domain-lookup
+interface FastEthernet0/0
+ description LAN A
+ ip address 189.186.200.1 255.255.255.0
+ no shutdown
+interface FastEthernet4/0
+ description P2P I k R-B
+ ip address 189.186.202.129 255.255.255.252
+ no shutdown
+interface FastEthernet5/0
+ description P2P P k R-H
+ ip address 189.186.202.158 255.255.255.252
+ no shutdown
+exit
+ip route 189.186.198.0 255.255.255.0 189.186.202.130
+ip route 189.186.199.0 255.255.255.0 189.186.202.130
+ip route 189.186.202.0 255.255.255.128 189.186.202.130
+ip route 189.186.194.0 255.255.254.0 189.186.202.130
+ip route 189.186.196.0 255.255.254.0 189.186.202.157
+ip route 189.186.201.0 255.255.255.0 189.186.202.157
+ip route 189.186.192.0 255.255.254.0 189.186.202.157
+ip route 189.186.202.132 255.255.255.252 189.186.202.130
+ip route 189.186.202.136 255.255.255.252 189.186.202.130
+ip route 189.186.202.140 255.255.255.252 189.186.202.130
+ip route 189.186.202.144 255.255.255.252 189.186.202.157
+ip route 189.186.202.148 255.255.255.252 189.186.202.157
+ip route 189.186.202.152 255.255.255.252 189.186.202.157
+end
+write memory
+
+! ===== R-B =====
+enable
+configure terminal
+hostname R-B
+no ip domain-lookup
+interface FastEthernet0/0
+ description LAN B
+ ip address 189.186.198.1 255.255.255.0
+ no shutdown
+interface FastEthernet4/0
+ description P2P J k R-C
+ ip address 189.186.202.133 255.255.255.252
+ no shutdown
+interface FastEthernet5/0
+ description P2P I k R-A
+ ip address 189.186.202.130 255.255.255.252
+ no shutdown
+exit
+ip route 189.186.199.0 255.255.255.0 189.186.202.134
+ip route 189.186.202.0 255.255.255.128 189.186.202.134
+ip route 189.186.194.0 255.255.254.0 189.186.202.134
+ip route 189.186.196.0 255.255.254.0 189.186.202.134
+ip route 189.186.201.0 255.255.255.0 189.186.202.129
+ip route 189.186.192.0 255.255.254.0 189.186.202.129
+ip route 189.186.200.0 255.255.255.0 189.186.202.129
+ip route 189.186.202.136 255.255.255.252 189.186.202.134
+ip route 189.186.202.140 255.255.255.252 189.186.202.134
+ip route 189.186.202.144 255.255.255.252 189.186.202.134
+ip route 189.186.202.148 255.255.255.252 189.186.202.129
+ip route 189.186.202.152 255.255.255.252 189.186.202.129
+ip route 189.186.202.156 255.255.255.252 189.186.202.129
+end
+write memory
+
+! ===== R-C =====
+enable
+configure terminal
+hostname R-C
+no ip domain-lookup
+interface FastEthernet0/0
+ description LAN C
+ ip address 189.186.199.1 255.255.255.0
+ no shutdown
+interface FastEthernet4/0
+ description P2P K k R-D
+ ip address 189.186.202.137 255.255.255.252
+ no shutdown
+interface FastEthernet5/0
+ description P2P J k R-B
+ ip address 189.186.202.134 255.255.255.252
+ no shutdown
+exit
+ip route 189.186.202.0 255.255.255.128 189.186.202.138
+ip route 189.186.194.0 255.255.254.0 189.186.202.138
+ip route 189.186.196.0 255.255.254.0 189.186.202.138
+ip route 189.186.201.0 255.255.255.0 189.186.202.138
+ip route 189.186.192.0 255.255.254.0 189.186.202.133
+ip route 189.186.200.0 255.255.255.0 189.186.202.133
+ip route 189.186.198.0 255.255.255.0 189.186.202.133
+ip route 189.186.202.140 255.255.255.252 189.186.202.138
+ip route 189.186.202.144 255.255.255.252 189.186.202.138
+ip route 189.186.202.148 255.255.255.252 189.186.202.138
+ip route 189.186.202.152 255.255.255.252 189.186.202.133
+ip route 189.186.202.156 255.255.255.252 189.186.202.133
+ip route 189.186.202.128 255.255.255.252 189.186.202.133
+end
+write memory
+
+! ===== R-D =====
+enable
+configure terminal
+hostname R-D
+no ip domain-lookup
+interface FastEthernet0/0
+ description LAN D
+ ip address 189.186.202.1 255.255.255.128
+ no shutdown
+interface FastEthernet4/0
+ description P2P L k R-E
+ ip address 189.186.202.141 255.255.255.252
+ no shutdown
+interface FastEthernet5/0
+ description P2P K k R-C
+ ip address 189.186.202.138 255.255.255.252
+ no shutdown
+exit
+ip route 189.186.194.0 255.255.254.0 189.186.202.142
+ip route 189.186.196.0 255.255.254.0 189.186.202.142
+ip route 189.186.201.0 255.255.255.0 189.186.202.142
+ip route 189.186.192.0 255.255.254.0 189.186.202.142
+ip route 189.186.200.0 255.255.255.0 189.186.202.137
+ip route 189.186.198.0 255.255.255.0 189.186.202.137
+ip route 189.186.199.0 255.255.255.0 189.186.202.137
+ip route 189.186.202.144 255.255.255.252 189.186.202.142
+ip route 189.186.202.148 255.255.255.252 189.186.202.142
+ip route 189.186.202.152 255.255.255.252 189.186.202.142
+ip route 189.186.202.156 255.255.255.252 189.186.202.137
+ip route 189.186.202.128 255.255.255.252 189.186.202.137
+ip route 189.186.202.132 255.255.255.252 189.186.202.137
+end
+write memory
+
+! ===== R-E =====
+enable
+configure terminal
+hostname R-E
+no ip domain-lookup
+interface FastEthernet0/0
+ description LAN E
+ ip address 189.186.194.1 255.255.254.0
+ no shutdown
+interface FastEthernet4/0
+ description P2P M k R-F
+ ip address 189.186.202.145 255.255.255.252
+ no shutdown
+interface FastEthernet5/0
+ description P2P L k R-D
+ ip address 189.186.202.142 255.255.255.252
+ no shutdown
+exit
+ip route 189.186.196.0 255.255.254.0 189.186.202.146
+ip route 189.186.201.0 255.255.255.0 189.186.202.146
+ip route 189.186.192.0 255.255.254.0 189.186.202.146
+ip route 189.186.200.0 255.255.255.0 189.186.202.146
+ip route 189.186.198.0 255.255.255.0 189.186.202.141
+ip route 189.186.199.0 255.255.255.0 189.186.202.141
+ip route 189.186.202.0 255.255.255.128 189.186.202.141
+ip route 189.186.202.148 255.255.255.252 189.186.202.146
+ip route 189.186.202.152 255.255.255.252 189.186.202.146
+ip route 189.186.202.156 255.255.255.252 189.186.202.146
+ip route 189.186.202.128 255.255.255.252 189.186.202.141
+ip route 189.186.202.132 255.255.255.252 189.186.202.141
+ip route 189.186.202.136 255.255.255.252 189.186.202.141
+end
+write memory
+
+! ===== R-F =====
+enable
+configure terminal
+hostname R-F
+no ip domain-lookup
+interface FastEthernet0/0
+ description LAN F
+ ip address 189.186.196.1 255.255.254.0
+ no shutdown
+interface FastEthernet4/0
+ description P2P N k R-G
+ ip address 189.186.202.149 255.255.255.252
+ no shutdown
+interface FastEthernet5/0
+ description P2P M k R-E
+ ip address 189.186.202.146 255.255.255.252
+ no shutdown
+exit
+ip route 189.186.201.0 255.255.255.0 189.186.202.150
+ip route 189.186.192.0 255.255.254.0 189.186.202.150
+ip route 189.186.200.0 255.255.255.0 189.186.202.150
+ip route 189.186.198.0 255.255.255.0 189.186.202.150
+ip route 189.186.199.0 255.255.255.0 189.186.202.145
+ip route 189.186.202.0 255.255.255.128 189.186.202.145
+ip route 189.186.194.0 255.255.254.0 189.186.202.145
+ip route 189.186.202.152 255.255.255.252 189.186.202.150
+ip route 189.186.202.156 255.255.255.252 189.186.202.150
+ip route 189.186.202.128 255.255.255.252 189.186.202.150
+ip route 189.186.202.132 255.255.255.252 189.186.202.145
+ip route 189.186.202.136 255.255.255.252 189.186.202.145
+ip route 189.186.202.140 255.255.255.252 189.186.202.145
+end
+write memory
+
+! ===== R-G =====
+enable
+configure terminal
+hostname R-G
+no ip domain-lookup
+interface FastEthernet0/0
+ description LAN G
+ ip address 189.186.201.1 255.255.255.0
+ no shutdown
+interface FastEthernet4/0
+ description P2P O k R-H
+ ip address 189.186.202.153 255.255.255.252
+ no shutdown
+interface FastEthernet5/0
+ description P2P N k R-F
+ ip address 189.186.202.150 255.255.255.252
+ no shutdown
+exit
+ip route 189.186.192.0 255.255.254.0 189.186.202.154
+ip route 189.186.200.0 255.255.255.0 189.186.202.154
+ip route 189.186.198.0 255.255.255.0 189.186.202.154
+ip route 189.186.199.0 255.255.255.0 189.186.202.154
+ip route 189.186.202.0 255.255.255.128 189.186.202.149
+ip route 189.186.194.0 255.255.254.0 189.186.202.149
+ip route 189.186.196.0 255.255.254.0 189.186.202.149
+ip route 189.186.202.156 255.255.255.252 189.186.202.154
+ip route 189.186.202.128 255.255.255.252 189.186.202.154
+ip route 189.186.202.132 255.255.255.252 189.186.202.154
+ip route 189.186.202.136 255.255.255.252 189.186.202.149
+ip route 189.186.202.140 255.255.255.252 189.186.202.149
+ip route 189.186.202.144 255.255.255.252 189.186.202.149
+end
+write memory
+
+! ===== R-H =====
+enable
+configure terminal
+hostname R-H
+no ip domain-lookup
+interface FastEthernet0/0
+ description LAN H
+ ip address 189.186.192.1 255.255.254.0
+ no shutdown
+interface FastEthernet4/0
+ description P2P P k R-A
+ ip address 189.186.202.157 255.255.255.252
+ no shutdown
+interface FastEthernet5/0
+ description P2P O k R-G
+ ip address 189.186.202.154 255.255.255.252
+ no shutdown
+exit
+ip route 189.186.200.0 255.255.255.0 189.186.202.158
+ip route 189.186.198.0 255.255.255.0 189.186.202.158
+ip route 189.186.199.0 255.255.255.0 189.186.202.158
+ip route 189.186.202.0 255.255.255.128 189.186.202.158
+ip route 189.186.194.0 255.255.254.0 189.186.202.153
+ip route 189.186.196.0 255.255.254.0 189.186.202.153
+ip route 189.186.201.0 255.255.255.0 189.186.202.153
+ip route 189.186.202.128 255.255.255.252 189.186.202.158
+ip route 189.186.202.132 255.255.255.252 189.186.202.158
+ip route 189.186.202.136 255.255.255.252 189.186.202.158
+ip route 189.186.202.140 255.255.255.252 189.186.202.153
+ip route 189.186.202.144 255.255.255.252 189.186.202.153
+ip route 189.186.202.148 255.255.255.252 189.186.202.153
+end
+write memory
